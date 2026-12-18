@@ -16,7 +16,7 @@ export function App() {
       <header className="sticky top-0 z-30 border-b border-stone-300 bg-[#f6f4ef]/90 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-stone-900">
-            <span className="font-editorial text-base">AI Command Center</span>
+            <span className="font-editorial text-base">Workflow Lab</span>
             <span className="rounded border border-stone-300 bg-[#fffdf9] px-1.5 py-0.5 font-mono text-[10px] text-stone-600">
               PoC
             </span>
@@ -44,7 +44,7 @@ export function App() {
       </main>
 
       <footer className="border-t border-stone-300 py-8 text-center text-xs text-stone-500">
-        Interactive AI Command Center — Prova de Conceito desenvolvida para portfólio.
+        Workflow Lab — Prova de Conceito desenvolvida para portfólio.
       </footer>
     </div>
   );

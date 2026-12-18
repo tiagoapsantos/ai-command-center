@@ -35,7 +35,7 @@ export function CommandBar({ query, onQueryChange, activeCategory, summary }: Co
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <span className="font-mono text-xs uppercase tracking-widest text-[#c2410c]">
-            Interactive AI Command Center · PoC
+            Workflow Lab · PoC
           </span>
           <span className="inline-flex items-center gap-1.5 rounded border border-stone-300 bg-[#fffdf9] px-2 py-1 font-mono text-[11px] text-stone-600">
             <Command className="h-3 w-3" /> K para focar
