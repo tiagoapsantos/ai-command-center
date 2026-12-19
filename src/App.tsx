@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { CommandBar } from './components/CommandBar';
 import { BeforeAfterGrid } from './components/BeforeAfterGrid';
 import { AutomationSandbox } from './components/AutomationSandbox';
+import { EndToEndPipeline } from './components/EndToEndPipeline';
 import { WORKFLOWS, interpretCommand } from './data/commandData';
 
 export function App() {
@@ -28,6 +29,9 @@ export function App() {
             <a href="#sandbox" className="transition hover:text-stone-900">
               Sandbox
             </a>
+            <a href="#pipeline" className="transition hover:text-stone-900">
+              Fluxo E2E
+            </a>
           </nav>
         </div>
       </header>
@@ -41,6 +45,7 @@ export function App() {
         />
         <BeforeAfterGrid workflows={visibleWorkflows} />
         <AutomationSandbox />
+        <EndToEndPipeline />
       </main>
 
       <footer className="border-t border-stone-300 py-8 text-center text-xs text-stone-500">
